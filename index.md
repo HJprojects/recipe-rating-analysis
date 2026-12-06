@@ -57,6 +57,22 @@ recipes with missing average ratings.
 The mean rating was approximately 4.63, and the median
 cooking time was 35 minutes.
 
+### Cleaned DataFrame
+
+The following table shows the first five rows of the cleaned
+dataset with the columns most relevant to my analysis.
+
+| id | minutes | n_steps | n_ingredients | avg_rating |
+|---:|---:|---:|---:|---:|
+| 333281 | 40 | 10 | 9 | 4.0 |
+| 453467 | 45 | 12 | 11 | 5.0 |
+| 306168 | 40 | 6 | 9 | 5.0 |
+| 286009 | 120 | 7 | 7 | 5.0 |
+| 475785 | 90 | 17 | 13 | 5.0 |
+
+Each row represents a unique recipe, and avg_rating
+represents the average of its non-missing user ratings.
+
 ### Univariate Analysis
 
 <iframe src="assets/rating_distribution.html" width="100%" height="450" frameborder="0"></iframe>
